@@ -4,6 +4,12 @@
 </h1>
 
 <h3 align="center">B.Tech IT'27 | Full Stack Dev | ML Enthusiast</h3>
+<div id="header" align="center">  
+<img src="https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExa3Nyc25ycG12cGJzb3BrcjFseTQyanNzbW1mdnJhZzJmNGpvaGs3dCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/L1R1tvI9svkIWwpVYr/giphy.gif"  width="400"/> 
+</div>
+
+<div align="center">
+
 
 <div align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=500&lines=Java+Developer;Full+Stack+Web+Developer;ML+%26+AI+Enthusiast;Building+real-world+solutions" />
