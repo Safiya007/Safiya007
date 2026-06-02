@@ -9,9 +9,13 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=500&lines=Java+Developer;Full+Stack+Web+Developer;ML+%26+AI+Enthusiast;Building+real-world+solutions" />
 </div>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Safiya007&icon=0&color=8b5cf6&style=for-the-badge" alt="Profile views" />
-</p>
+
+<div align="center">
+    
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=900&size=23&duration=3000&pause=500&color=FDFEFE&background=2A2E3425&center=true&vCenter=true&&lines=Welcome+to+my+Github+profile!;BTech'27+Undergrad;Passionate+about+Coding!)](https://git.io/typing-svg)
+
+</div>
+
 
 ---
 
