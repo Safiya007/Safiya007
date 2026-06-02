@@ -46,6 +46,13 @@
 ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
 ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
 
+<div align="center"
+	
+![Snake animation](https://raw.githubusercontent.com/neeru24/neeru24/output/github-snake-dark.svg)
+
+</div>
+
+
 # 📊 GitHub Stats:
 <p align="center">
   <img src="https://github-readme-stats.shion.dev/api?username=Safiya007&theme=radical&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
